@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Member Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Library Member Registration</h2>
+
+    <form id="memberForm">
+
+        <label>Member Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" id="phone" placeholder="Enter phone number" required>
+
+        <label>Address:</label>
+        <textarea id="address" placeholder="Enter your address" required></textarea>
+
+        <label>Membership Type:</label>
+        <select id="membership" required>
+            <option value="">Select Membership</option>
+            <option value="Student">Student</option>
+            <option value="Regular">Regular</option>
+            <option value="Premium">Premium</option>
+        </select>
+
+        <label>Joining Date:</label>
+        <input type="date" id="date" required>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
